@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazon</title>
+</head>
+<body>
+
+    <h2>
+        products
+    </h2>
+
+
+
+    <script>
+        const product1 = {
+            name : 'basketball',
+            price : 100,
+            avalable : 10,
+            rating :4.5
+                };
+
+                const product2 = {
+            name : 'cricketball',
+            price : 200,
+            avalable : 10,
+            rating :4.5
+                };
+
+                console.log(product1);
+
+                product1.price +=25;
+                console.log(product1.price);
+
+                //adding a property intp the object...
+                
+                product1['delivery time'] =  3 +" days";
+
+                console.log(product1);
+
+                expensive();
+
+                function expensive(){
+                    let price1=product1.price;
+                    let price2=product2.price;
+                     
+                    if(price1>price2){
+                        console.log(product1.price);
+                    }
+                    else{
+                        console.log("the expenive oroduct her is" +product2.price);
+                    }
+                }
+
+                 const product3 = {
+            name : 'basketball',
+            price : 100,
+            avalable : 10,
+            rating :4.5
+                };
+
+                const product4 = {
+           name : 'basketball',
+            price : 1001,
+            avalable : 10,
+            rating :4.5
+                };
+
+                function issame(product3,product4){
+                    return product3.price === product4.price;
+                }
+                issame(product3,product4); //value here is only return from the other...
+                console.log(issame(product3,product4));
+
+                for(let i=0;i<3;i++){
+                    console.log("test for loopppp");
+
+                }
+
+
+    </script>
+    
+</body>
+</html>

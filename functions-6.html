@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Function Example</title>
+</head>
+<body>
+
+  <h2>JavaScript Function Demo</h2>
+
+  <!-- Button triggers the function -->
+  <button onclick="sayHello()">Click Me</button>
+
+  <button onclick="showName('Mothish')">Show My Name</button>
+
+  <button onclick="calculate()">Add Numbers</button>
+
+  <script>
+
+    // 1. Simple function (no input)
+    function sayHello() {
+      alert("Hello Mothish kanna!");
+    }
+
+    // 2. Function with input parameter
+    function showName(name) {
+      alert("Your name is " + name);
+    }
+
+    // 3. Function returning a value
+    function add(a, b) {
+      return a + b;
+    }
+
+    // 4. Another function calling the return function
+    function calculate() {
+      let result = add(10, 20);
+      alert("10 + 20 = " + result);
+    }
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variables</title>
+</head>
+<body>
+
+    <h1>varibles machhiii</h1>
+
+<button 
+onclick=" console.log(`tot quantity is : ${quantity}`)">
+    show quantity
+</button>
+
+<button onclick=" quantity +=1;  console.log(`tot quantity is : ${quantity}`)">  
+        add to cart
+</button>
+
+<button onclick="quantity+=2;  
+    console.log(`tot quantity is : ${quantity}`)"> 
+    add+2
+</button>
+
+<button onclick= "quantity+=10; console.log(`tot quantity : ${quantity}`) ">
+        add+10
+</button>
+
+<button onclick="
+quantity=0; console.log(`tot quantity : ${quantity}`)">
+    reset the cart
+</button>
+
+<input 
+onclick=" alert(al) "
+type="text" placeholder="write something">
+
+    
+
+    <script>
+        let a=1;  //it is function scope..it cannot be redeclareed with same variable
+        let b="mtohsis";   //it is block scope  ..it can be redeclared with same variable
+        const c=96; //this cannot be changed
+      const pi=3.25;
+
+
+        let quantity=0;
+
+        const al="want to write?";
+
+    </script>
+</body>
+</html>
+
+<!-- we learnt
+Variables = a way to save values
+
+Re-assign a variable
+
+Created the Cart Quantity feature
+
+Shortcuts for re-assigning a variable
+
+Naming conventions and best practices
+
+3 ways to create a variable: let, const, var -->

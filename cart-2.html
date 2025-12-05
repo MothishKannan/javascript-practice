@@ -1,0 +1,74 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>var1</title>
+</head>
+<body>
+    
+
+    <h1>varible display</h1>
+
+    <button onclick="showName()">name</button>
+
+    <h1>RESTAURENT</h1>
+
+    <h3>items</h3>
+    
+    <h2>coffeee</h2>
+    <h6>price :10</h6>
+    <button onclick="cofee += 1; cofe() ">buy</button>
+    <button onclick="cofee -= 1; cofe()">remove</button>
+    <h2>biscuit</h2>
+    <h6>price : 5</h6>
+    <button onclick=" biscuit += 1; bis()">buy</button>
+    <button onclick=" biscuit -= 1; bis()">remove</button>
+    <h2>soup</h2>
+    <h6>price : 20</h6>
+    <button onclick="  soupp += 1; soup()">buy</button>
+    <button onclick="   soupp -= 1; soup()">remove</button>
+    
+
+    <button onclick="showTotal()">total price </button>
+
+
+ <script>
+       let name = "mothish kannan";
+
+    function showName() {
+        console.log(`The name is ${name}`);
+    }
+
+    let price =0;
+     let cofee=0;
+      let biscuit=0;
+       let soupp=0;
+
+    function cofe() {
+        price+=10;
+       
+         
+        console.log('coffee item nos : ' +cofee);
+    }
+      function bis() {
+        price+=5;
+       
+        
+        console.log('coffee item nos : ' + biscuit);
+    }
+      function soup() {
+        price+=20;
+
+      
+        console.log('coffee item nos : ' + soupp);
+    }
+   function showTotal() {
+        const totalWithTax = price * 1.6; // 60% tax example
+        console.log('The total price to pay including tax is ' + totalWithTax);
+    }
+
+
+    </script>
+    
+</body>
+</html>

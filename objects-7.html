@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object</title>
+</head>
+<body>
+    <h1>
+        We are learning the javascript objects
+
+    </h1>
+    
+
+
+
+    <script>
+         
+        const product = { //object begins
+       name : 'mothish kannan ',
+       marks : 100
+
+        };
+
+        console.log(product);
+        console.log(product.name);
+        product.name ='mothish ..here changing via object name'
+         console.log(product.name);
+
+         //to add a new key value pair in product
+         product.newpropert ='truely added';
+         console.log(product);
+
+         //to delete the pair 
+         delete product.newpropert;
+         console.log(product); //deleted the newpropert
+
+         const pro={
+            name : 'kannan',
+
+            rating : {
+                star : 4.8,
+                reviews :80
+            },
+
+           fun : function printing(){
+            console.log("the function iinside the object is also stored by key valur pair");
+
+           }
+         }
+         console.log( typeof console);  //console is a object 
+         console.log( typeof console.log); // the log is a function inside the object console in js
+
+         
+
+
+
+        
+    </script>
+</body>
+</html>
+

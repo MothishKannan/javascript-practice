@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+</head>
+<body>
+
+    <h1>JSON is a inbuilt object in js which has less features..<br>
+        and litlle differnce compared to the normal objects in js
+    <br>
+and the other diff is the js object only undersatnd by js..but the jsom syntax is 
+more universal and understood by other languages ..and easy to connect</h1>
+
+<h3>advantages main use is to <br>to send data b/w computers and to <br> store data</h3>
+
+    <h2>
+        the json is the object in javascript  adn it has less features compared to normal js object<br>
+        eg : in json object we cannot  have functions in it and <br> there is rule all string inside this object need 
+        to be in diuble quotes ""
+    </h2>
+
+
+
+    <script>
+
+
+      const pro={
+            name : 'kannan',
+
+            rating : {
+                star : 4.8,
+                reviews :80
+            },
+
+           fun : function printing(){
+            console.log("the function iinside the object is also stored by key valur pair");
+
+           }
+         }
+
+        //json is an in built object of js
+        console.log("it a an " +typeof JSON);
+        console.log("it is an  " +typeof JSON.stringify); //this method to send 
+
+         console.log("it is an  " +typeof JSON.parse);
+
+         let chengeTojsonstring= JSON.stringify(pro);  //converted to json string ..
+         // and it do not store functions
+         console.log(chengeTojsonstring);
+
+         //to again convert the json string(object) into the js object then ....we use
+         let changetoobj = JSON.parse(chengeTojsonstring);
+         console.log(changetoobj);
+
+        
+
+    </script>
+    
+</body>
+</html>

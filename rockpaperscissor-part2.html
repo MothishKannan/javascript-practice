@@ -1,0 +1,110 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>namma thaa</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <h2>ROCK PAPER AND SCISSOR HAPPY FUNNY GAME </h2>
+  <button onclick=" let res = computerMove('rock')
+  ">rock</button>
+   <button onclick="computerMove('paper')">paper</button>
+ <button onclick="computerMove('scissor')">scissor</button>
+
+ <button onclick="reset()">reset the scores</button>
+
+
+
+
+
+<script>
+//to reset the scoress
+function reset(){
+    score.win =0;
+     score.loss =0;
+      score.tie=0;
+       alert("Score reset successfully!");
+}
+ const score ={
+    win :0,
+    loss :0,
+    tie:0
+ }
+
+  let commove='';
+
+  function computerMove(playerMove){
+
+    let  a = Math.random();
+
+    if(a >=0 && a <= 1/3){
+      commove= 'rock';
+    }
+    else if(a>=1/3 && a<= 2/3){
+     commove= 'paper';
+    }
+    else if(a>2/3 && a<=1){
+     commove= 'scissor';
+    }
+    let result='';
+
+
+
+
+   
+     // ALL LOGIC IN ONE PLACE
+    if (playerMove === commove) {
+      result = "TIE";
+    }
+    else if (
+        (playerMove === "rock" && commove === "scissor") ||
+        (playerMove === "paper" && commove === "rock") ||
+        (playerMove === "scissor" && commove === "paper")
+    ) {
+      result = "YOU WIN";
+    }
+    else {
+      result = "YOU LOSE";
+    }
+
+    if(result === "YOU WIN"){
+        score.win =score.win +1;
+    }
+    else if(resulr ="YOU LOSE"){
+        score.loss=score.loss+1;
+
+    }
+    else{
+        score.tie=score.tie+1;
+    }
+
+    alert(`You picked ${playerMove}\nComputer picked ${commove}\nResult: ${result} \n The total score IN WIN : ${score.win} \n The total score IN LOSS : ${score.loss} \n The total score IN TIE : ${score.tie}`);
+    
+  }
+ 
+    
+  
+ 
+//we can use let , var ,const insise the function ..but not inside the object ////
+
+  let car = {
+  brand: "BMW",        // property
+  model: "X5",         // property
+
+  start() {            // method
+    let speed = 100;   // ✔ allowed
+    const fuel = "petrol"; // ✔ allowed
+    var status = "running"; // ✔ allowed
+
+    console.log(speed, fuel, status);
+  }
+};
+
+
+</script>
+    
+</body>
+</html>
