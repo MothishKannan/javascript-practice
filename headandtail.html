@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>headtail</title>
+</head>
+<body>
+
+
+    
+   <h1>Head Tail Game  including the json into it,,,,</h1>
+
+<button onclick="tossup('tails')">Tails</button>
+<button onclick="tossup('heads')">Heads</button>
+<button onclick="showscores()">show the results  so far</button>
+
+    <script> 
+
+  
+    let toss='';
+
+   let scores = JSON.parse(localStorage.getItem("scores")) || {
+
+        win : 0,
+        loss : 0,
+
+
+
+    };
+//alert msg for the games we wo
+    function   showscores(){
+    alert(`the scores is win :${scores.win}, losses : ${scores.loss}` )
+    
+    }
+
+    console.log(`the scores is win :${scores.win}, losses : ${scores.loss}` )
+ 
+   function tossup(playerChoice) {
+    let randomValue = Math.random();
+    let result='';
+
+    if (randomValue < 0.5) {
+        toss = 'tails';
+    } else {
+        toss = 'heads';
+    }
+
+    // Correct message
+    if (toss === playerChoice) {
+        console.log(`Toss is ${toss}. You WIN!`);
+        scores.win +=1;
+
+
+    } else {
+        console.log(`Toss is ${toss}. You LOSE!`);
+        scores.loss += 1;
+    }
+
+    let convert= JSON.stringify(scores);
+    localStorage.setItem("scores", convert);
+
+}
+
+    
+
+        
+
+
+    </script>
+    
+</body>
+</html>
